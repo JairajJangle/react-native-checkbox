@@ -2951,10 +2951,13 @@ __metadata:
     test-renderer: "npm:~1.3.3"
     typescript: "npm:^5.2.2"
   peerDependencies:
+    "@react-native-vector-icons/material-design-icons": "*"
     react: "*"
     react-native: "*"
     react-native-vector-icons: "*"
   peerDependenciesMeta:
+    "@react-native-vector-icons/material-design-icons":
+      optional: true
     react-native-vector-icons:
       optional: true
   languageName: unknown

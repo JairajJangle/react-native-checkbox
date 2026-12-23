@@ -23,6 +23,14 @@ jest.mock(
   { virtual: true }
 );
 
+jest.mock(
+  '@react-native-vector-icons/material-design-icons',
+  () => {
+    throw new Error('must not be loaded when a preferred library is present');
+  },
+  { virtual: true }
+);
+
 async function renderCheckbox(props: Partial<CheckboxProps> = {}) {
   await render(<Checkbox status="unchecked" testID="checkbox" {...props} />);
 }

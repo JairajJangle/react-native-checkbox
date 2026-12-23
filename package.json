@@ -112,11 +112,15 @@
     "typescript": "^5.2.2"
   },
   "peerDependencies": {
+    "@react-native-vector-icons/material-design-icons": "*",
     "react": "*",
     "react-native": "*",
     "react-native-vector-icons": "*"
   },
   "peerDependenciesMeta": {
+    "@react-native-vector-icons/material-design-icons": {
+      "optional": true
+    },
     "react-native-vector-icons": {
       "optional": true
     }

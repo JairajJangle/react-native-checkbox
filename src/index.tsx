@@ -17,7 +17,8 @@ import {
 } from './constants';
 import { getStyles } from './styles';
 
-// Import either Expo or React Native Vector Icons based on availability
+// Each require must stay directly inside its own try block with a literal path:
+// that is what makes Metro treat a missing icon library as optional.
 function loadMaterialIcon() {
   try {
     return require('@expo/vector-icons/MaterialCommunityIcons').default;
@@ -27,10 +28,16 @@ function loadMaterialIcon() {
         'react-native-vector-icons/MaterialCommunityIcons'
       ).default;
     } catch (error) {
-      console.error(
-        'No icon library found. Please install either @expo/vector-icons or react-native-vector-icons'
-      );
-      return null;
+      try {
+        return require(
+          '@react-native-vector-icons/material-design-icons'
+        ).default;
+      } catch (err) {
+        console.error(
+          'No icon library found. Please install either @expo/vector-icons, @react-native-vector-icons/material-design-icons or react-native-vector-icons'
+        );
+        return null;
+      }
     }
   }
 }
