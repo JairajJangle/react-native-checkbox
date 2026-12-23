@@ -1,3 +1,39 @@
+## [1.1.0](https://github.com/JairajJangle/react-native-checkbox/compare/v1.0.10...v1.1.0) (2026-12-23)
+
+### Features
+
+* support @react-native-vector-icons/material-design-icons ([235469b](https://github.com/JairajJangle/react-native-checkbox/commit/235469bc4062021ab338a20c2d16195755f8c8ec))
+
+### Documentation
+
+* **changelog:** add missing notes for the latest release ([87a2647](https://github.com/JairajJangle/react-native-checkbox/commit/87a26471e001bd86ebc3b73b33d7980e188ae4b9))
+* update icon package installation ([3a67c6e](https://github.com/JairajJangle/react-native-checkbox/commit/3a67c6e2d2ad9633850dc5eeedb203696eaee294))
+
+### Build System
+
+* **deps:** bump js-yaml from 3.15.1 to 3.15.2 ([c9165c2](https://github.com/JairajJangle/react-native-checkbox/commit/c9165c2f9525b975aa5e271a8cce7ab2904f928b))
+* **deps:** patch fast-uri advisories via lockfile refresh ([df93039](https://github.com/JairajJangle/react-native-checkbox/commit/df93039cbaf484f7edbaac05832d07ec6a13a22f))
+
+### Miscellaneous Chores
+
+* **deps:** bump cross-spawn, terser and ws ([3069c20](https://github.com/JairajJangle/react-native-checkbox/commit/3069c206ce7c49ef6fb710d5ccddca7d26ed8709))
+* **deps:** bump es-toolkit to 1.54.0 ([ddd2340](https://github.com/JairajJangle/react-native-checkbox/commit/ddd234045fcaf88c0867bc78f1e1d6741ef4889c))
+* **deps:** bump postcss-selector-parser and semver ([53ffd50](https://github.com/JairajJangle/react-native-checkbox/commit/53ffd5098b149af594c609920a2a5211ca1bdda0))
+* **deps:** bump release-it to 21 and node to 24.24.0 ([1a0fe17](https://github.com/JairajJangle/react-native-checkbox/commit/1a0fe170068e2c9ebae99281aa07142d3397b089))
+* **deps:** bump vulnerable transitive deps ([59ea31c](https://github.com/JairajJangle/react-native-checkbox/commit/59ea31c5cd7747ac9935170f3e717e93c2507c0e))
+* **deps:** remove unused resolutions ([059f91b](https://github.com/JairajJangle/react-native-checkbox/commit/059f91b6eedf07c017f2900f7115e50fb76a6c49))
+* **deps:** upgrade example to expo 58 and react native 0.88 ([0678e47](https://github.com/JairajJangle/react-native-checkbox/commit/0678e470eb52a15756f10a785a5b4b7d2f2341d4))
+
+### Continuous Integration
+
+* release a major for breaking commits ([50c409d](https://github.com/JairajJangle/react-native-checkbox/commit/50c409d2620806f76c6c60195e31bdc39f21dcfb))
+* **release:** list every commit type in release notes ([3d4e370](https://github.com/JairajJangle/react-native-checkbox/commit/3d4e370c2268f80b7b2e82a7c328de236f8c2793))
+* **release:** stop publishing releases for chore(deps) commits ([6a86792](https://github.com/JairajJangle/react-native-checkbox/commit/6a86792fd13f28c269651e249f3ef856cef71485))
+
+### Tests
+
+* cover the public api of Checkbox ([dc28d78](https://github.com/JairajJangle/react-native-checkbox/commit/dc28d78378a123c1d8b987d75091c422a56c58a6))
+
 ## [1.0.10](https://github.com/JairajJangle/react-native-checkbox/compare/v1.0.9...v1.0.10) (2026-10-25)
 
 ### Miscellaneous Chores
