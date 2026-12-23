@@ -29,10 +29,13 @@ npm install @futurejj/react-native-checkbox
 
 ### Icon Dependencies
 
-This component uses Material Community Icons. You'll need to install either:
+This component uses Material Community Icons. It needs one of these packages and loads the first one it finds:
 
-- `@expo/vector-icons` (if using Expo - built-in)
-- `react-native-vector-icons` (if using React Native CLI - follow the installation instructions for `react-native-vector-icons`)
+1. `@expo/vector-icons`: included in Expo SDK 55 and earlier. From Expo SDK 56 on, run `npx expo install @expo/vector-icons`.
+2. `react-native-vector-icons`: for React Native CLI projects. Follow its installation instructions, including the font setup. This package is deprecated by its maintainers.
+3. `@react-native-vector-icons/material-design-icons`: the maintained successor of `react-native-vector-icons`. Follow its [setup instructions](https://github.com/oblador/react-native-vector-icons).
+
+Without any of them, the checkbox renders as an empty outlined box in every state and logs an error.
 
 ## Usage
 
